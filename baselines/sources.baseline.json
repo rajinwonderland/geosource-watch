@@ -1,0 +1,1607 @@
+{
+  "generated_at": "2026-12-17T20:07:21Z",
+  "sources": {
+    "epa-regions": {
+      "error": null,
+      "extras": {},
+      "fetched_at": "2026-12-17T20:07:20Z",
+      "fields": [
+        {
+          "alias": "Region",
+          "name": "REGION",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "OBJECTID",
+          "name": "OBJECTID",
+          "nullable": false,
+          "type": "esriFieldTypeOID"
+        },
+        {
+          "alias": "Shape",
+          "name": "Shape",
+          "nullable": true,
+          "type": "esriFieldTypeGeometry"
+        }
+      ],
+      "geometry_type": "esriGeometryPolygon",
+      "id": "epa-regions",
+      "kind": "arcgis_layer",
+      "lifecycle": {
+        "content_status": null,
+        "description": "EPA Administrative Region boundaries derived from State boundaries. <br/> Click the metadata link for details: <br/> <a href='https://edg.epa.gov/metadata/rest/document?xsl=esri_fgdc&xml=/Public/OEI/EPA_Facilities/layer_metadata/RegionBoundaries.XML' target='_blank'>https://edg.epa.gov/metadata/rest/document?xsl=esri_fgdc&xml=/Public/OEI/EPA_Facilities/layer_metadata/RegionBoundaries.XML</a> <br/> EPA OEI",
+        "signals": []
+      },
+      "name": "EPA Regions",
+      "provider": "EPA",
+      "spatial_reference": {
+        "latestWkid": 3857,
+        "wkid": 102100
+      },
+      "url": "https://geopub.epa.gov/arcgis/rest/services/OW/EligibleAreasEPAregions/MapServer/1"
+    },
+    "fema-nfhl-flood-hazard-zones": {
+      "error": null,
+      "extras": {},
+      "fetched_at": "2026-12-17T20:07:16Z",
+      "fields": [
+        {
+          "alias": "GFID",
+          "length": 36,
+          "name": "GFID",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "OBJECTID",
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID"
+        },
+        {
+          "alias": "DFIRM_ID",
+          "length": 6,
+          "name": "DFIRM_ID",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "VERSION_ID",
+          "length": 11,
+          "name": "VERSION_ID",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "FLD_AR_ID",
+          "length": 32,
+          "name": "FLD_AR_ID",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "STUDY_TYP",
+          "length": 38,
+          "name": "STUDY_TYP",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "FLD_ZONE",
+          "length": 17,
+          "name": "FLD_ZONE",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "ZONE_SUBTY",
+          "length": 76,
+          "name": "ZONE_SUBTY",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "SFHA_TF",
+          "length": 1,
+          "name": "SFHA_TF",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "STATIC_BFE",
+          "name": "STATIC_BFE",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "V_DATUM",
+          "length": 17,
+          "name": "V_DATUM",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "DEPTH",
+          "name": "DEPTH",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "LEN_UNIT",
+          "length": 16,
+          "name": "LEN_UNIT",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "VELOCITY",
+          "name": "VELOCITY",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "VEL_UNIT",
+          "length": 20,
+          "name": "VEL_UNIT",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "AR_REVERT",
+          "length": 17,
+          "name": "AR_REVERT",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "AR_SUBTRV",
+          "length": 57,
+          "name": "AR_SUBTRV",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "BFE_REVERT",
+          "name": "BFE_REVERT",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "DEP_REVERT",
+          "name": "DEP_REVERT",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "DUAL_ZONE",
+          "length": 1,
+          "name": "DUAL_ZONE",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "SOURCE_CIT",
+          "length": 21,
+          "name": "SOURCE_CIT",
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "SHAPE",
+          "name": "SHAPE",
+          "type": "esriFieldTypeGeometry"
+        },
+        {
+          "alias": "GlobalID",
+          "length": 38,
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID"
+        },
+        {
+          "alias": "SHAPE.STArea()",
+          "name": "SHAPE.STArea()",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "SHAPE.STLength()",
+          "name": "SHAPE.STLength()",
+          "type": "esriFieldTypeDouble"
+        }
+      ],
+      "geometry_type": "esriGeometryPolygon",
+      "id": "fema-nfhl-flood-hazard-zones",
+      "kind": "arcgis_layer",
+      "lifecycle": {
+        "content_status": null,
+        "description": "The S_Fld_Haz_Ar table contains information about the flood hazards within the flood risk project area. These zones are used by FEMA to designate the SFHA and for insurance rating purposes. These data are the regulatory flood zones designated by FEMA.",
+        "signals": []
+      },
+      "name": "Flood Hazard Zones",
+      "provider": "FEMA",
+      "spatial_reference": {
+        "latestWkid": 4269,
+        "wkid": 4269
+      },
+      "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHLWMS/MapServer/28"
+    },
+    "fema-openfema-disaster-declarations": {
+      "error": null,
+      "extras": {
+        "api_version": "v2",
+        "entity_name": "DisasterDeclarationsSummaries",
+        "metadata_url": "/api/open/v2/DisasterDeclarationsSummaries?%24top=1&%24metadata=true"
+      },
+      "fetched_at": "2026-12-17T20:07:19Z",
+      "fields": [
+        {
+          "alias": "femaDeclarationString",
+          "name": "femaDeclarationString",
+          "type": "string"
+        },
+        {
+          "alias": "disasterNumber",
+          "name": "disasterNumber",
+          "type": "integer"
+        },
+        {
+          "alias": "state",
+          "name": "state",
+          "type": "string"
+        },
+        {
+          "alias": "declarationType",
+          "name": "declarationType",
+          "type": "string"
+        },
+        {
+          "alias": "declarationDate",
+          "name": "declarationDate",
+          "type": "string"
+        },
+        {
+          "alias": "fyDeclared",
+          "name": "fyDeclared",
+          "type": "integer"
+        },
+        {
+          "alias": "incidentType",
+          "name": "incidentType",
+          "type": "string"
+        },
+        {
+          "alias": "declarationTitle",
+          "name": "declarationTitle",
+          "type": "string"
+        },
+        {
+          "alias": "ihProgramDeclared",
+          "name": "ihProgramDeclared",
+          "type": "boolean"
+        },
+        {
+          "alias": "iaProgramDeclared",
+          "name": "iaProgramDeclared",
+          "type": "boolean"
+        },
+        {
+          "alias": "paProgramDeclared",
+          "name": "paProgramDeclared",
+          "type": "boolean"
+        },
+        {
+          "alias": "hmProgramDeclared",
+          "name": "hmProgramDeclared",
+          "type": "boolean"
+        },
+        {
+          "alias": "incidentBeginDate",
+          "name": "incidentBeginDate",
+          "type": "string"
+        },
+        {
+          "alias": "incidentEndDate",
+          "name": "incidentEndDate",
+          "type": "null"
+        },
+        {
+          "alias": "disasterCloseoutDate",
+          "name": "disasterCloseoutDate",
+          "type": "null"
+        },
+        {
+          "alias": "tribalRequest",
+          "name": "tribalRequest",
+          "type": "boolean"
+        },
+        {
+          "alias": "fipsStateCode",
+          "name": "fipsStateCode",
+          "type": "string"
+        },
+        {
+          "alias": "fipsCountyCode",
+          "name": "fipsCountyCode",
+          "type": "string"
+        },
+        {
+          "alias": "placeCode",
+          "name": "placeCode",
+          "type": "string"
+        },
+        {
+          "alias": "designatedArea",
+          "name": "designatedArea",
+          "type": "string"
+        },
+        {
+          "alias": "declarationRequestNumber",
+          "name": "declarationRequestNumber",
+          "type": "string"
+        },
+        {
+          "alias": "declarationRequestDate",
+          "name": "declarationRequestDate",
+          "type": "string"
+        },
+        {
+          "alias": "lastIAFilingDate",
+          "name": "lastIAFilingDate",
+          "type": "null"
+        },
+        {
+          "alias": "incidentId",
+          "name": "incidentId",
+          "type": "string"
+        },
+        {
+          "alias": "region",
+          "name": "region",
+          "type": "integer"
+        },
+        {
+          "alias": "designatedIncidentTypes",
+          "name": "designatedIncidentTypes",
+          "type": "string"
+        },
+        {
+          "alias": "lastRefresh",
+          "name": "lastRefresh",
+          "type": "string"
+        },
+        {
+          "alias": "hash",
+          "name": "hash",
+          "type": "string"
+        },
+        {
+          "alias": "id",
+          "name": "id",
+          "type": "string"
+        }
+      ],
+      "geometry_type": null,
+      "id": "fema-openfema-disaster-declarations",
+      "kind": "openfema",
+      "lifecycle": {
+        "content_status": null,
+        "description": "/api/open/v2/DisasterDeclarationsSummaries?%24top=1&%24metadata=true OpenFEMA entity DisasterDeclarationsSummaries API version v2",
+        "signals": []
+      },
+      "name": "DisasterDeclarationsSummaries",
+      "provider": "FEMA",
+      "spatial_reference": null,
+      "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries"
+    },
+    "nifc-wfigs-current-perimeters": {
+      "error": null,
+      "extras": {
+        "agol_owner": "NIFC_Authoritative",
+        "agol_title": "WFIGS Current Interagency Fire Perimeters",
+        "service_item_id": "d1c32af3212341869b3c810f1a215824"
+      },
+      "fetched_at": "2026-12-17T20:07:19Z",
+      "fields": [
+        {
+          "alias": "OBJECTID",
+          "name": "OBJECTID",
+          "nullable": false,
+          "type": "esriFieldTypeOID"
+        },
+        {
+          "alias": "poly_SourceOID",
+          "name": "poly_SourceOID",
+          "nullable": true,
+          "type": "esriFieldTypeInteger"
+        },
+        {
+          "alias": "poly_IncidentName",
+          "length": 50,
+          "name": "poly_IncidentName",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_FeatureCategory",
+          "length": 50,
+          "name": "poly_FeatureCategory",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_MapMethod",
+          "length": 25,
+          "name": "poly_MapMethod",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_GISAcres",
+          "name": "poly_GISAcres",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "poly_DeleteThis",
+          "length": 30,
+          "name": "poly_DeleteThis",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_FeatureAccess",
+          "length": 50,
+          "name": "poly_FeatureAccess",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_FeatureStatus",
+          "length": 20,
+          "name": "poly_FeatureStatus",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_IsVisible",
+          "length": 5,
+          "name": "poly_IsVisible",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_CreateDate",
+          "length": 8,
+          "name": "poly_CreateDate",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "poly_DateCurrent",
+          "length": 8,
+          "name": "poly_DateCurrent",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "poly_PolygonDateTime",
+          "length": 8,
+          "name": "poly_PolygonDateTime",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "poly_IRWINID",
+          "length": 38,
+          "name": "poly_IRWINID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_FORID",
+          "length": 38,
+          "name": "poly_FORID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_Acres_AutoCalc",
+          "name": "poly_Acres_AutoCalc",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "poly_SourceGlobalID",
+          "length": 38,
+          "name": "poly_SourceGlobalID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "poly_Source",
+          "length": 50,
+          "name": "poly_Source",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_SourceOID",
+          "name": "attr_SourceOID",
+          "nullable": true,
+          "type": "esriFieldTypeInteger"
+        },
+        {
+          "alias": "attr_ABCDMisc",
+          "length": 4,
+          "name": "attr_ABCDMisc",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_ADSPermissionState",
+          "length": 100,
+          "name": "attr_ADSPermissionState",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_CalculatedAcres",
+          "name": "attr_CalculatedAcres",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_ContainmentDateTime",
+          "length": 8,
+          "name": "attr_ContainmentDateTime",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_ControlDateTime",
+          "length": 8,
+          "name": "attr_ControlDateTime",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_CreatedBySystem",
+          "length": 255,
+          "name": "attr_CreatedBySystem",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_IncidentSize",
+          "name": "attr_IncidentSize",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_DiscoveryAcres",
+          "name": "attr_DiscoveryAcres",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_DispatchCenterID",
+          "length": 6,
+          "name": "attr_DispatchCenterID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_EstimatedCostToDate",
+          "name": "attr_EstimatedCostToDate",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_FinalAcres",
+          "name": "attr_FinalAcres",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_FFReportApprovedByTitle",
+          "length": 100,
+          "name": "attr_FFReportApprovedByTitle",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FFReportApprovedByUnit",
+          "length": 6,
+          "name": "attr_FFReportApprovedByUnit",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FFReportApprovedDate",
+          "length": 8,
+          "name": "attr_FFReportApprovedDate",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_FireBehaviorGeneral",
+          "length": 20,
+          "name": "attr_FireBehaviorGeneral",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireBehaviorGeneral1",
+          "length": 50,
+          "name": "attr_FireBehaviorGeneral1",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireBehaviorGeneral2",
+          "length": 50,
+          "name": "attr_FireBehaviorGeneral2",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireBehaviorGeneral3",
+          "length": 50,
+          "name": "attr_FireBehaviorGeneral3",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireCause",
+          "length": 15,
+          "name": "attr_FireCause",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireCauseGeneral",
+          "length": 100,
+          "name": "attr_FireCauseGeneral",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireCauseSpecific",
+          "length": 200,
+          "name": "attr_FireCauseSpecific",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireCode",
+          "length": 4,
+          "name": "attr_FireCode",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireDepartmentID",
+          "length": 5,
+          "name": "attr_FireDepartmentID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireDiscoveryDateTime",
+          "length": 8,
+          "name": "attr_FireDiscoveryDateTime",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_FireMgmtComplexity",
+          "length": 25,
+          "name": "attr_FireMgmtComplexity",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FireOutDateTime",
+          "length": 8,
+          "name": "attr_FireOutDateTime",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_FireStrategyConfinePercent",
+          "name": "attr_FireStrategyConfinePercent",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_FireStrategyFullSuppPrcnt",
+          "name": "attr_FireStrategyFullSuppPrcnt",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_FireStrategyMonitorPercent",
+          "name": "attr_FireStrategyMonitorPercent",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_FireStrategyPointZonePrcnt",
+          "name": "attr_FireStrategyPointZonePrcnt",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_FSJobCode",
+          "length": 2,
+          "name": "attr_FSJobCode",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FSOverrideCode",
+          "length": 4,
+          "name": "attr_FSOverrideCode",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_GACC",
+          "length": 50,
+          "name": "attr_GACC",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_ICS209ReportDateTime",
+          "length": 8,
+          "name": "attr_ICS209ReportDateTime",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_ICS209RptForTimePeriodFrom",
+          "length": 8,
+          "name": "attr_ICS209RptForTimePeriodFrom",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_ICS209RptForTimePeriodTo",
+          "length": 8,
+          "name": "attr_ICS209RptForTimePeriodTo",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_ICS209ReportStatus",
+          "length": 1,
+          "name": "attr_ICS209ReportStatus",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_IncidentManagementOrg",
+          "length": 255,
+          "name": "attr_IncidentManagementOrg",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_IncidentName",
+          "length": 50,
+          "name": "attr_IncidentName",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_IncidentShortDescription",
+          "length": 80,
+          "name": "attr_IncidentShortDescription",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_IncidentTypeCategory",
+          "length": 2,
+          "name": "attr_IncidentTypeCategory",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_IncidentTypeKind",
+          "length": 2,
+          "name": "attr_IncidentTypeKind",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_InitialLatitude",
+          "name": "attr_InitialLatitude",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_InitialLongitude",
+          "name": "attr_InitialLongitude",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_InitialResponseAcres",
+          "name": "attr_InitialResponseAcres",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_InitialResponseDateTime",
+          "length": 8,
+          "name": "attr_InitialResponseDateTime",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_IrwinID",
+          "length": 38,
+          "name": "attr_IrwinID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_IsFireCauseInvestigated",
+          "name": "attr_IsFireCauseInvestigated",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_IsFireCodeRequested",
+          "name": "attr_IsFireCodeRequested",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_IsFSAssisted",
+          "name": "attr_IsFSAssisted",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_IsMultiJurisdictional",
+          "name": "attr_IsMultiJurisdictional",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_IsReimbursable",
+          "name": "attr_IsReimbursable",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_IsTrespass",
+          "name": "attr_IsTrespass",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_IsUnifiedCommand",
+          "name": "attr_IsUnifiedCommand",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_LocalIncidentIdentifier",
+          "length": 10,
+          "name": "attr_LocalIncidentIdentifier",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_ModifiedBySystem",
+          "length": 255,
+          "name": "attr_ModifiedBySystem",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_PercentContained",
+          "name": "attr_PercentContained",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_PercentPerimToBeContained",
+          "name": "attr_PercentPerimToBeContained",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_POOCity",
+          "length": 50,
+          "name": "attr_POOCity",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOCounty",
+          "length": 100,
+          "name": "attr_POOCounty",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POODispatchCenterID",
+          "length": 6,
+          "name": "attr_POODispatchCenterID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOFips",
+          "length": 5,
+          "name": "attr_POOFips",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOJurisdictionalAgency",
+          "length": 50,
+          "name": "attr_POOJurisdictionalAgency",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOJurisdictionalUnit",
+          "length": 6,
+          "name": "attr_POOJurisdictionalUnit",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOJurisdictUnitParentUnit",
+          "length": 6,
+          "name": "attr_POOJurisdictUnitParentUnit",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOLandownerCategory",
+          "length": 7,
+          "name": "attr_POOLandownerCategory",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOLandownerKind",
+          "length": 7,
+          "name": "attr_POOLandownerKind",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOLegalDescPrincipalMerid",
+          "length": 30,
+          "name": "attr_POOLegalDescPrincipalMerid",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOLegalDescQtr",
+          "length": 2,
+          "name": "attr_POOLegalDescQtr",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOLegalDescQtrQtr",
+          "length": 2,
+          "name": "attr_POOLegalDescQtrQtr",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOLegalDescRange",
+          "length": 5,
+          "name": "attr_POOLegalDescRange",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOLegalDescSection",
+          "name": "attr_POOLegalDescSection",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_POOLegalDescTownship",
+          "length": 5,
+          "name": "attr_POOLegalDescTownship",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOPredictiveServiceAreaID",
+          "length": 6,
+          "name": "attr_POOPredictiveServiceAreaID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOProtectingAgency",
+          "length": 50,
+          "name": "attr_POOProtectingAgency",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOProtectingUnit",
+          "length": 6,
+          "name": "attr_POOProtectingUnit",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_POOState",
+          "length": 6,
+          "name": "attr_POOState",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_PredominantFuelGroup",
+          "length": 100,
+          "name": "attr_PredominantFuelGroup",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_PredominantFuelModel",
+          "length": 100,
+          "name": "attr_PredominantFuelModel",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_PrimaryFuelModel",
+          "length": 30,
+          "name": "attr_PrimaryFuelModel",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_SecondaryFuelModel",
+          "length": 30,
+          "name": "attr_SecondaryFuelModel",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_TotalIncidentPersonnel",
+          "name": "attr_TotalIncidentPersonnel",
+          "nullable": true,
+          "type": "esriFieldTypeInteger"
+        },
+        {
+          "alias": "attr_UniqueFireIdentifier",
+          "length": 22,
+          "name": "attr_UniqueFireIdentifier",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_FORID",
+          "length": 38,
+          "name": "attr_FORID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_WFDSSDecisionStatus",
+          "length": 20,
+          "name": "attr_WFDSSDecisionStatus",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_EstimatedFinalCost",
+          "name": "attr_EstimatedFinalCost",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_OrganizationalAssessment",
+          "length": 25,
+          "name": "attr_OrganizationalAssessment",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_StratDecisionPublishDate",
+          "length": 8,
+          "name": "attr_StratDecisionPublishDate",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_CreatedOnDateTime_dt",
+          "length": 8,
+          "name": "attr_CreatedOnDateTime_dt",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_ModifiedOnDateTime_dt",
+          "length": 8,
+          "name": "attr_ModifiedOnDateTime_dt",
+          "nullable": true,
+          "type": "esriFieldTypeDate"
+        },
+        {
+          "alias": "attr_Source",
+          "length": 50,
+          "name": "attr_Source",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_ActiveFireCandidate",
+          "name": "attr_ActiveFireCandidate",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_IsCpxChild",
+          "name": "attr_IsCpxChild",
+          "nullable": true,
+          "type": "esriFieldTypeSmallInteger"
+        },
+        {
+          "alias": "attr_CpxName",
+          "length": 50,
+          "name": "attr_CpxName",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_CpxID",
+          "length": 38,
+          "name": "attr_CpxID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "attr_SourceGlobalID",
+          "length": 38,
+          "name": "attr_SourceGlobalID",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        },
+        {
+          "alias": "GlobalID",
+          "length": 38,
+          "name": "GlobalID",
+          "nullable": false,
+          "type": "esriFieldTypeGlobalID"
+        },
+        {
+          "alias": "Shape__Area",
+          "name": "Shape__Area",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "Shape__Length",
+          "name": "Shape__Length",
+          "nullable": true,
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "alias": "attr_IncidentComplexityLevel",
+          "length": 25,
+          "name": "attr_IncidentComplexityLevel",
+          "nullable": true,
+          "type": "esriFieldTypeString"
+        }
+      ],
+      "geometry_type": "esriGeometryPolygon",
+      "id": "nifc-wfigs-current-perimeters",
+      "kind": "arcgis_layer",
+      "lifecycle": {
+        "content_status": "public_authoritative",
+        "description": "<div><p><br />The Wildland Fire Interagency Geospatial Services (WFIGS) Group provides authoritative geospatial data products under the interagency Wildland Fire Data Program. Hosted in the National Interagency Fire Center ArcGIS Online Organization (The NIFC Org), WFIGS provides both internal and public facing data, accessible in a variety of formats.<br /></p></div>This service includes perimeters for <a href='https://www.nwcg.gov/term/glossary/wildland-fire' target='_blank' rel='nofollow ugc noopener noreferrer'>wildland fire</a> <a href='https://www.nwcg.gov/term/glossary/incident' target='_blank' rel='nofollow ugc noopener noreferrer'>incidents</a> that meet the following criteria:<div><ul><li>Categorized in the <a href='https://www.forestsandrangelands.gov/WFIT/applications/IRWIN/index.shtml' target='_blank' rel='nofollow ugc noopener noreferrer'>IRWIN</a> (Integrated Reporting of Wildland Fire Information) integration service as a <a href='https://www.nwcg.gov/term/glossary/wildfire' target='_blank' rel='nofollow ugc noopener noreferrer'>Wildfire</a> (WF) or <a href='https://www.nwcg.gov/term/glossary/prescribed-fire' target='_blank' rel='nofollow ugc noopener noreferrer'...",
+        "signals": []
+      },
+      "name": "Perimeters",
+      "provider": "NIFC",
+      "spatial_reference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "url": "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Interagency_Perimeters_Current/FeatureServer/0"
+    },
+    "nrel-afdc-stations": {
+      "error": null,
+      "extras": {
+        "auth": "api_key",
+        "format": "csv"
+      },
+      "fetched_at": "2026-12-17T20:07:21Z",
+      "fields": [
+        {
+          "alias": "Fuel Type Code",
+          "name": "Fuel Type Code",
+          "type": "string"
+        },
+        {
+          "alias": "Station Name",
+          "name": "Station Name",
+          "type": "string"
+        },
+        {
+          "alias": "Street Address",
+          "name": "Street Address",
+          "type": "string"
+        },
+        {
+          "alias": "Intersection Directions",
+          "name": "Intersection Directions",
+          "type": "string"
+        },
+        {
+          "alias": "City",
+          "name": "City",
+          "type": "string"
+        },
+        {
+          "alias": "State",
+          "name": "State",
+          "type": "string"
+        },
+        {
+          "alias": "ZIP",
+          "name": "ZIP",
+          "type": "string"
+        },
+        {
+          "alias": "Plus4",
+          "name": "Plus4",
+          "type": "string"
+        },
+        {
+          "alias": "Station Phone",
+          "name": "Station Phone",
+          "type": "string"
+        },
+        {
+          "alias": "Status Code",
+          "name": "Status Code",
+          "type": "string"
+        },
+        {
+          "alias": "Expected Date",
+          "name": "Expected Date",
+          "type": "string"
+        },
+        {
+          "alias": "Groups With Access Code",
+          "name": "Groups With Access Code",
+          "type": "string"
+        },
+        {
+          "alias": "Access Days Time",
+          "name": "Access Days Time",
+          "type": "string"
+        },
+        {
+          "alias": "Cards Accepted",
+          "name": "Cards Accepted",
+          "type": "string"
+        },
+        {
+          "alias": "BD Blends",
+          "name": "BD Blends",
+          "type": "string"
+        },
+        {
+          "alias": "NG Fill Type Code",
+          "name": "NG Fill Type Code",
+          "type": "string"
+        },
+        {
+          "alias": "NG PSI",
+          "name": "NG PSI",
+          "type": "string"
+        },
+        {
+          "alias": "EV Level1 EVSE Num",
+          "name": "EV Level1 EVSE Num",
+          "type": "string"
+        },
+        {
+          "alias": "EV Level2 EVSE Num",
+          "name": "EV Level2 EVSE Num",
+          "type": "string"
+        },
+        {
+          "alias": "EV DC Fast Count",
+          "name": "EV DC Fast Count",
+          "type": "string"
+        },
+        {
+          "alias": "EV Other Info",
+          "name": "EV Other Info",
+          "type": "string"
+        },
+        {
+          "alias": "EV Network",
+          "name": "EV Network",
+          "type": "string"
+        },
+        {
+          "alias": "EV Network Web",
+          "name": "EV Network Web",
+          "type": "string"
+        },
+        {
+          "alias": "Geocode Status",
+          "name": "Geocode Status",
+          "type": "string"
+        },
+        {
+          "alias": "Latitude",
+          "name": "Latitude",
+          "type": "string"
+        },
+        {
+          "alias": "Longitude",
+          "name": "Longitude",
+          "type": "string"
+        },
+        {
+          "alias": "Date Last Confirmed",
+          "name": "Date Last Confirmed",
+          "type": "string"
+        },
+        {
+          "alias": "ID",
+          "name": "ID",
+          "type": "string"
+        },
+        {
+          "alias": "Updated At",
+          "name": "Updated At",
+          "type": "string"
+        },
+        {
+          "alias": "Owner Type Code",
+          "name": "Owner Type Code",
+          "type": "string"
+        },
+        {
+          "alias": "Federal Agency ID",
+          "name": "Federal Agency ID",
+          "type": "string"
+        },
+        {
+          "alias": "Federal Agency Name",
+          "name": "Federal Agency Name",
+          "type": "string"
+        },
+        {
+          "alias": "Open Date",
+          "name": "Open Date",
+          "type": "string"
+        },
+        {
+          "alias": "Hydrogen Status Link",
+          "name": "Hydrogen Status Link",
+          "type": "string"
+        },
+        {
+          "alias": "NG Vehicle Class",
+          "name": "NG Vehicle Class",
+          "type": "string"
+        },
+        {
+          "alias": "LPG Primary",
+          "name": "LPG Primary",
+          "type": "string"
+        },
+        {
+          "alias": "E85 Blender Pump",
+          "name": "E85 Blender Pump",
+          "type": "string"
+        },
+        {
+          "alias": "EV Connector Types",
+          "name": "EV Connector Types",
+          "type": "string"
+        },
+        {
+          "alias": "Country",
+          "name": "Country",
+          "type": "string"
+        },
+        {
+          "alias": "Intersection Directions (French)",
+          "name": "Intersection Directions (French)",
+          "type": "string"
+        },
+        {
+          "alias": "Access Days Time (French)",
+          "name": "Access Days Time (French)",
+          "type": "string"
+        },
+        {
+          "alias": "BD Blends (French)",
+          "name": "BD Blends (French)",
+          "type": "string"
+        },
+        {
+          "alias": "Groups With Access Code (French)",
+          "name": "Groups With Access Code (French)",
+          "type": "string"
+        },
+        {
+          "alias": "Hydrogen Is Retail",
+          "name": "Hydrogen Is Retail",
+          "type": "string"
+        },
+        {
+          "alias": "Access Code",
+          "name": "Access Code",
+          "type": "string"
+        },
+        {
+          "alias": "Access Detail Code",
+          "name": "Access Detail Code",
+          "type": "string"
+        },
+        {
+          "alias": "Federal Agency Code",
+          "name": "Federal Agency Code",
+          "type": "string"
+        },
+        {
+          "alias": "Facility Type",
+          "name": "Facility Type",
+          "type": "string"
+        },
+        {
+          "alias": "CNG Dispenser Num",
+          "name": "CNG Dispenser Num",
+          "type": "string"
+        },
+        {
+          "alias": "CNG On-Site Renewable Source",
+          "name": "CNG On-Site Renewable Source",
+          "type": "string"
+        },
+        {
+          "alias": "CNG Total Compression Capacity",
+          "name": "CNG Total Compression Capacity",
+          "type": "string"
+        },
+        {
+          "alias": "CNG Storage Capacity",
+          "name": "CNG Storage Capacity",
+          "type": "string"
+        },
+        {
+          "alias": "LNG On-Site Renewable Source",
+          "name": "LNG On-Site Renewable Source",
+          "type": "string"
+        },
+        {
+          "alias": "E85 Other Ethanol Blends",
+          "name": "E85 Other Ethanol Blends",
+          "type": "string"
+        },
+        {
+          "alias": "EV Pricing",
+          "name": "EV Pricing",
+          "type": "string"
+        },
+        {
+          "alias": "EV Pricing (French)",
+          "name": "EV Pricing (French)",
+          "type": "string"
+        },
+        {
+          "alias": "LPG Nozzle Types",
+          "name": "LPG Nozzle Types",
+          "type": "string"
+        },
+        {
+          "alias": "Hydrogen Pressures",
+          "name": "Hydrogen Pressures",
+          "type": "string"
+        },
+        {
+          "alias": "Hydrogen Standards",
+          "name": "Hydrogen Standards",
+          "type": "string"
+        },
+        {
+          "alias": "CNG Fill Type Code",
+          "name": "CNG Fill Type Code",
+          "type": "string"
+        },
+        {
+          "alias": "CNG PSI",
+          "name": "CNG PSI",
+          "type": "string"
+        },
+        {
+          "alias": "CNG Vehicle Class",
+          "name": "CNG Vehicle Class",
+          "type": "string"
+        },
+        {
+          "alias": "LNG Vehicle Class",
+          "name": "LNG Vehicle Class",
+          "type": "string"
+        },
+        {
+          "alias": "EV On-Site Renewable Source",
+          "name": "EV On-Site Renewable Source",
+          "type": "string"
+        },
+        {
+          "alias": "Restricted Access",
+          "name": "Restricted Access",
+          "type": "string"
+        },
+        {
+          "alias": "RD Blends",
+          "name": "RD Blends",
+          "type": "string"
+        },
+        {
+          "alias": "RD Blends (French)",
+          "name": "RD Blends (French)",
+          "type": "string"
+        },
+        {
+          "alias": "RD Blended with Biodiesel",
+          "name": "RD Blended with Biodiesel",
+          "type": "string"
+        },
+        {
+          "alias": "RD Maximum Biodiesel Level",
+          "name": "RD Maximum Biodiesel Level",
+          "type": "string"
+        },
+        {
+          "alias": "NPS Unit Name",
+          "name": "NPS Unit Name",
+          "type": "string"
+        },
+        {
+          "alias": "CNG Station Sells Renewable Natural Gas",
+          "name": "CNG Station Sells Renewable Natural Gas",
+          "type": "string"
+        },
+        {
+          "alias": "LNG Station Sells Renewable Natural Gas",
+          "name": "LNG Station Sells Renewable Natural Gas",
+          "type": "string"
+        },
+        {
+          "alias": "Maximum Vehicle Class",
+          "name": "Maximum Vehicle Class",
+          "type": "string"
+        },
+        {
+          "alias": "EV Workplace Charging",
+          "name": "EV Workplace Charging",
+          "type": "string"
+        },
+        {
+          "alias": "Funding Sources",
+          "name": "Funding Sources",
+          "type": "string"
+        },
+        {
+          "alias": "EV Power Sharing",
+          "name": "EV Power Sharing",
+          "type": "string"
+        }
+      ],
+      "geometry_type": "point",
+      "id": "nrel-afdc-stations",
+      "kind": "nrel_afdc",
+      "lifecycle": {
+        "content_status": null,
+        "description": "NREL Alternative Fuel Data Center station locator export",
+        "signals": []
+      },
+      "name": "Alternative Fuel Stations",
+      "provider": "NREL",
+      "spatial_reference": {
+        "wkid": 4326
+      },
+      "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.csv"
+    }
+  },
+  "version": 1
+}

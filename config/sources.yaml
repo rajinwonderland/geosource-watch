@@ -1,0 +1,32 @@
+# Starter watch list for public geospatial and energy data sources.
+# Commit a reviewed baseline alongside this file and update both together.
+sources:
+  - id: fema-nfhl-flood-hazard-zones
+    provider: FEMA
+    kind: arcgis_layer
+    url: https://hazards.fema.gov/arcgis/rest/services/public/NFHLWMS/MapServer/28
+    notes: National Flood Hazard Layer flood hazard zones via the public NFHLWMS service
+
+  - id: fema-openfema-disaster-declarations
+    provider: FEMA
+    kind: openfema
+    url: https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries
+    notes: OpenFEMA disaster declarations summaries API
+
+  - id: nifc-wfigs-current-perimeters
+    provider: NIFC
+    kind: arcgis_layer
+    url: https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Interagency_Perimeters_Current/FeatureServer/0
+    notes: WFIGS current interagency fire perimeters
+
+  - id: epa-regions
+    provider: EPA
+    kind: arcgis_layer
+    url: https://geopub.epa.gov/arcgis/rest/services/OW/EligibleAreasEPAregions/MapServer/1
+    notes: EPA region polygons published by Office of Water
+
+  - id: nrel-afdc-stations
+    provider: NREL
+    kind: nrel_afdc
+    url: https://developer.nlr.gov/api/alt-fuel-stations/v1.csv
+    notes: Alternative Fuel Data Center station export. Uses DEMO_KEY unless AFDC_API_KEY is set.

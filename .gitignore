@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+src/*.egg-info/
+dist/
+build/
+.DS_Store
+geosource-watch-report.json
+.coverage
+htmlcov/

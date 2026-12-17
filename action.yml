@@ -1,0 +1,57 @@
+name: GeoSource Watch
+description: Watch public geospatial and government data sources for schema changes and deprecations.
+author: Raj K Singh
+
+branding:
+  icon: map
+  color: green
+
+inputs:
+  config:
+    description: Path to the sources YAML or JSON config
+    required: false
+    default: config/sources.yaml
+  baseline:
+    description: Path to the reviewed baseline JSON snapshot
+    required: false
+    default: baselines/sources.baseline.json
+  fail-on:
+    description: Fail the job when changes at this severity are found (breaking, warning, or none)
+    required: false
+    default: breaking
+  report-json:
+    description: Optional path for a machine-readable JSON report
+    required: false
+    default: geosource-watch-report.json
+  working-directory:
+    description: Directory that contains the config and baseline files
+    required: false
+    default: .
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Install GeoSource Watch
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: |
+        python -m pip install --upgrade pip
+        python -m pip install -r requirements.txt
+        python -m pip install -e .
+
+    - name: Compare live schemas to baseline
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        AFDC_API_KEY: ${{ env.AFDC_API_KEY }}
+      run: |
+        python -m geosource_watch check \
+          --config "${{ inputs.config }}" \
+          --baseline "${{ inputs.baseline }}" \
+          --fail-on "${{ inputs.fail-on }}" \
+          --report-json "${{ inputs.report-json }}"
