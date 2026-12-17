@@ -11,7 +11,7 @@ from typing import Sequence
 from .collectors import collect_source
 from .compare import compare_baselines
 from .config import load_sources_config
-from .models import BaselineDocument, Change, Severity, SourceSnapshot
+from .models import BaselineDocument, Change, ChangeKind, Severity, SourceSnapshot
 from .report import (
     append_github_summary,
     build_report_payload,
@@ -126,7 +126,19 @@ def run_check(
     print(markdown)
     append_github_summary(markdown, summary_md)
 
-    return _exit_code(changes, fail_on)
+    unavailable_ids = {item.id for item in current_list if item.error}
+    unavailable_ids.update(
+        change.source_id
+        for change in changes
+        if change.kind == ChangeKind.SOURCE_UNAVAILABLE
+    )
+
+    return _exit_code(
+        changes,
+        fail_on,
+        scanned=len(current_list),
+        unavailable=len(unavailable_ids),
+    )
 
 
 def _collect_all(sources: list[dict]) -> list[SourceSnapshot]:
@@ -142,9 +154,19 @@ def _collect_all(sources: list[dict]) -> list[SourceSnapshot]:
     return results
 
 
-def _exit_code(changes: list[Change], fail_on: str) -> int:
+def _exit_code(
+    changes: list[Change],
+    fail_on: str,
+    *,
+    scanned: int = 0,
+    unavailable: int = 0,
+) -> int:
     if fail_on == "none":
         return 0
+
+    # A total outage is never a clean pass, even if severities were mislabeled.
+    if scanned > 0 and unavailable >= scanned:
+        return 1
 
     blocking = {Severity.BREAKING, Severity.ERROR}
     if fail_on == "warning":
@@ -152,6 +174,8 @@ def _exit_code(changes: list[Change], fail_on: str) -> int:
 
     for change in changes:
         if change.severity in blocking:
+            return 1
+        if change.kind == ChangeKind.SOURCE_UNAVAILABLE:
             return 1
     return 0
 

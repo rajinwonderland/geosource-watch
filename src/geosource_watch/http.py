@@ -10,7 +10,9 @@ from typing import Any
 DEFAULT_TIMEOUT = 30
 DEFAULT_RETRIES = 3
 DEFAULT_BACKOFF_SECONDS = 1.5
-DEFAULT_USER_AGENT = "geosource-watch/0.1 (+https://github.com/veritron/geosource-watch)"
+DEFAULT_USER_AGENT = (
+    "geosource-watch/0.1 (+https://github.com/rajinwonderland/geosource-watch)"
+)
 RETRYABLE_STATUS_CODES = {408, 425, 429, 500, 502, 503, 504}
 
 
